@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureGrpc", "AzureGrpc\AzureGrpc.csproj", "{DFA13F05-3278-4E29-B8FD-0298E1DE9A5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrpcService2", "GrpcService2\GrpcService2.csproj", "{1101B35A-89C2-4E05-A384-17C37D8C4F5F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DFA13F05-3278-4E29-B8FD-0298E1DE9A5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFA13F05-3278-4E29-B8FD-0298E1DE9A5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFA13F05-3278-4E29-B8FD-0298E1DE9A5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFA13F05-3278-4E29-B8FD-0298E1DE9A5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1101B35A-89C2-4E05-A384-17C37D8C4F5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1101B35A-89C2-4E05-A384-17C37D8C4F5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1101B35A-89C2-4E05-A384-17C37D8C4F5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1101B35A-89C2-4E05-A384-17C37D8C4F5F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
